@@ -1,4 +1,4 @@
-# Tutorial:QuickStarted with ASP.NET Core WebAPI
+
 In this chapter, you will learn:
 * Configure authorization service
 * Use databse authorization
