@@ -9,7 +9,7 @@ In this chapter, you will learn:
 1. Request first go in middleware call "CheckAuthorization" method.
 2. In "CheckAuthorization" method extract the credentials at the location you defined.The credential location is Query/Header/Cookie.
 3. Check your defined authorization source sequence.Once the source returns the authorization status, the remaining sources will not be executed.  
-Default sequence: 
+> Default sequence: 
 > AuthCenter -> Cache -> Database -> Default(Attribute)
 4. You need to define your own AuthHandler.You can define the "Cahce" and "Database" authorization behavior in the sequence.
 5. If your AuthHanler returns true, then your business code will execute normally.If false you need keep looking. 
